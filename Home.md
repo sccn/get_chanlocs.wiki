@@ -1,7 +1,7 @@
 <h3>
 
 <b>*get_chanlocs*: Compute 3-D electrode positions from a 3-D head image
-==\> <u>[Download the *get_chanlocs* User Guide](https://sccn.ucsd.edu/mediawiki/images/5/5f/Get_chanlocs_userguide.pdf)</u></b>
+==\> <u>[Download the *get_chanlocs* User Guide](https://sccn.ucsd.edu/eeglab/download/Get_chanlocs_userguide.pdf)</u></b>
 
 </h3>
 
@@ -222,7 +222,7 @@ plug-in's GitHub repository.
 -------------------------
 
 View/download the [*get_chanlocs* User
-Guide](https://sccn.ucsd.edu/mediawiki/images/5/5f/Get_chanlocs_userguide.pdf)
+Guide](https://sccn.ucsd.edu/eeglab/download/Get_chanlocs_userguide.pdf)
 
 <div align=left>
 
