@@ -5,7 +5,7 @@
 
 </h3>
 
-[](Get_chanlocs.jpg)
+![](Get_chanlocs.jpg)
 
 ### What is *get_chanlocs*?
 
