@@ -72,7 +72,7 @@ created for the montage used in the recorded experiment can be shown by
 human error in the electrode digitization process.
 
 <B>User Guide</B> See the illustrated [*get_chanlocs* User
-Guide](/Media:get_chanlocs_userguide.pdf "wikilink") for details.
+Guide](https://sccn.ucsd.edu/mediawiki/images/5/5f/Get_chanlocs_userguide.pdf) for details.
 
 <B>Uses:</B> Once the digitized electrode positions have been stored in
 the dataset, further (scalp field plotting and source localization)
@@ -222,7 +222,7 @@ plug-in's GitHub repository.
 -------------------------
 
 View/download the [*get_chanlocs* User
-Guide](/Media:get_chanlocs_userguide.pdf "wikilink")
+Guide](https://sccn.ucsd.edu/mediawiki/images/5/5f/Get_chanlocs_userguide.pdf)
 
 <div align=left>
 
