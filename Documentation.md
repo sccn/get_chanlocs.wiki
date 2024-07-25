@@ -1,4 +1,5 @@
 ![](Get_chanlocs.jpg)
+
 [Download the *get_chanlocs* User Guide](https://sccn.ucsd.edu/eeglab/download/Get_chanlocs_userguide.pdf)
 
 ### What is *get_chanlocs*?
